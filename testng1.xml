@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="home.HomePageTest"/>
+      <class name="textBoxes.TextBoxInputTest"/>
+      <class name="checkBox.CheckBoxTest"/>
+      <class name="radioButton.RadioButtonInputTest"/>
+      <class name = "dropDown.ColorDropDownInputTest"/>
+      <class name = "dropDown.CountryDropDownTest"/>
+      <class name="datePicker.datePicker1InputTest"/>
+      <class name="datePicker.datePicker2InputTest"/>
+      <class name="datePicker.datePicker3InputTest"/>
+      <class name="DoubleClick.DoubleClickInputTest"/>
+      <class name="MouseHover.mouseHoverPointTest"/>
+      <class name="DragDrop.DragDropInputTest"/>
+      <class name="Slider.SliderInputTest"/>
+      <class name="alertHandle.SimpleALertTest"/>
+  <class name="alertHandle.ConfirmationAlertTest"/>
+    <class name="alertHandle.PromptAlertTest"/>
+    <class name="WebTable.WebTableInputTest"/>
+     <class name="fileUpload.singleFile"/>
+    <class name="fileUpload.multipleUpload"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

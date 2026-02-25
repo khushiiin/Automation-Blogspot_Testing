@@ -1,0 +1,235 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>31/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Feb 25 22:13:53 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>219 seconds (219279 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='checkBox.CheckBoxTest.select_SundayMonday()'><b>select_SundayMonday</b><br>Test class: checkBox.CheckBoxTest</td>
+<td></td>
+<td>0</td>
+<td>checkBox.CheckBoxTest@66498326</td></tr>
+<tr>
+<td title='textBoxes.TextBoxInputTest.verify_emailTextBox()'><b>verify_emailTextBox</b><br>Test class: textBoxes.TextBoxInputTest</td>
+<td></td>
+<td>0</td>
+<td>textBoxes.TextBoxInputTest@51dcb805</td></tr>
+<tr>
+<td title='radioButton.RadioButtonInputTest.verify_clickFemale()'><b>verify_clickFemale</b><br>Test class: radioButton.RadioButtonInputTest</td>
+<td></td>
+<td>0</td>
+<td>radioButton.RadioButtonInputTest@cad498c</td></tr>
+<tr>
+<td title='datePicker.datePicker2InputTest.date2Select()'><b>date2Select</b><br>Test class: datePicker.datePicker2InputTest</td>
+<td></td>
+<td>0</td>
+<td>datePicker.datePicker2InputTest@6631f5ca</td></tr>
+<tr>
+<td title='dropDown.ColorDropDownInputTest.clickColor()'><b>clickColor</b><br>Test class: dropDown.ColorDropDownInputTest</td>
+<td></td>
+<td>0</td>
+<td>dropDown.ColorDropDownInputTest@1e6454ec</td></tr>
+<tr>
+<td title='WebTable.WebTableInputTest.verify_webTableRow()'><b>verify_webTableRow</b><br>Test class: WebTable.WebTableInputTest</td>
+<td></td>
+<td>0</td>
+<td>WebTable.WebTableInputTest@a2431d0</td></tr>
+<tr>
+<td title='textBoxes.TextBoxInputTest.verify_PhoneNumberTextBox()'><b>verify_PhoneNumberTextBox</b><br>Test class: textBoxes.TextBoxInputTest</td>
+<td></td>
+<td>0</td>
+<td>textBoxes.TextBoxInputTest@51dcb805</td></tr>
+<tr>
+<td title='datePicker.datePicker3InputTest.verify_DatePicker3()'><b>verify_DatePicker3</b><br>Test class: datePicker.datePicker3InputTest</td>
+<td></td>
+<td>0</td>
+<td>datePicker.datePicker3InputTest@5ace1ed4</td></tr>
+<tr>
+<td title='alertHandle.ConfirmationAlertTest.verify_ConfirmAccept()'><b>verify_ConfirmAccept</b><br>Test class: alertHandle.ConfirmationAlertTest</td>
+<td></td>
+<td>0</td>
+<td>alertHandle.ConfirmationAlertTest@34f5090e</td></tr>
+<tr>
+<td title='dropDown.CountryDropDownTest.selectIndia()'><b>selectIndia</b><br>Test class: dropDown.CountryDropDownTest</td>
+<td></td>
+<td>0</td>
+<td>dropDown.CountryDropDownTest@2accdbb5</td></tr>
+<tr>
+<td title='home.HomePageTest.verify_PageUrl()'><b>verify_PageUrl</b><br>Test class: home.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>home.HomePageTest@3315d2d7</td></tr>
+<tr>
+<td title='alertHandle.SimpleALertTest.verify_simpleAlert()'><b>verify_simpleAlert</b><br>Test class: alertHandle.SimpleALertTest</td>
+<td></td>
+<td>0</td>
+<td>alertHandle.SimpleALertTest@693fe6c9</td></tr>
+<tr>
+<td title='home.HomePageTest.verify_Heading()'><b>verify_Heading</b><br>Test class: home.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>home.HomePageTest@3315d2d7</td></tr>
+<tr>
+<td title='DragDrop.DragDropInputTest.verify_DragDrop()'><b>verify_DragDrop</b><br>Test class: DragDrop.DragDropInputTest</td>
+<td></td>
+<td>0</td>
+<td>DragDrop.DragDropInputTest@4e096385</td></tr>
+<tr>
+<td title='checkBox.CheckBoxTest.select_Days()'><b>select_Days</b><br>Test class: checkBox.CheckBoxTest</td>
+<td></td>
+<td>4</td>
+<td>checkBox.CheckBoxTest@66498326</td></tr>
+<tr>
+<td title='textBoxes.TextBoxInputTest.verify_AddressTextBox()'><b>verify_AddressTextBox</b><br>Test class: textBoxes.TextBoxInputTest</td>
+<td></td>
+<td>0</td>
+<td>textBoxes.TextBoxInputTest@51dcb805</td></tr>
+<tr>
+<td title='WebTable.WebTableInputTest.verify_CellDataWebTable()'><b>verify_CellDataWebTable</b><br>Test class: WebTable.WebTableInputTest</td>
+<td></td>
+<td>0</td>
+<td>WebTable.WebTableInputTest@a2431d0</td></tr>
+<tr>
+<td title='checkBox.CheckBoxTest.deselect_Monday()'><b>deselect_Monday</b><br>Test class: checkBox.CheckBoxTest</td>
+<td></td>
+<td>2</td>
+<td>checkBox.CheckBoxTest@66498326</td></tr>
+<tr>
+<td title='MouseHover.mouseHoverPointTest.verify_MouseHover()'><b>verify_MouseHover</b><br>Test class: MouseHover.mouseHoverPointTest</td>
+<td></td>
+<td>0</td>
+<td>MouseHover.mouseHoverPointTest@27ff5d15</td></tr>
+<tr>
+<td title='alertHandle.ConfirmationAlertTest.verify_ConfirmDismiss()'><b>verify_ConfirmDismiss</b><br>Test class: alertHandle.ConfirmationAlertTest</td>
+<td></td>
+<td>0</td>
+<td>alertHandle.ConfirmationAlertTest@34f5090e</td></tr>
+<tr>
+<td title='textBoxes.TextBoxInputTest.verify_NameTextBox()'><b>verify_NameTextBox</b><br>Test class: textBoxes.TextBoxInputTest</td>
+<td></td>
+<td>0</td>
+<td>textBoxes.TextBoxInputTest@51dcb805</td></tr>
+<tr>
+<td title='checkBox.CheckBoxTest.deselect_Days()'><b>deselect_Days</b><br>Test class: checkBox.CheckBoxTest</td>
+<td></td>
+<td>2</td>
+<td>checkBox.CheckBoxTest@66498326</td></tr>
+<tr>
+<td title='home.HomePageTest.verify_Title()'><b>verify_Title</b><br>Test class: home.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>home.HomePageTest@3315d2d7</td></tr>
+<tr>
+<td title='datePicker.datePicker1InputTest.date1Select()'><b>date1Select</b><br>Test class: datePicker.datePicker1InputTest</td>
+<td></td>
+<td>3</td>
+<td>datePicker.datePicker1InputTest@b62d79</td></tr>
+<tr>
+<td title='radioButton.RadioButtonInputTest.verify_clickMale()'><b>verify_clickMale</b><br>Test class: radioButton.RadioButtonInputTest</td>
+<td></td>
+<td>0</td>
+<td>radioButton.RadioButtonInputTest@cad498c</td></tr>
+<tr>
+<td title='WebTable.WebTableInputTest.verify_webTableCol()'><b>verify_webTableCol</b><br>Test class: WebTable.WebTableInputTest</td>
+<td></td>
+<td>0</td>
+<td>WebTable.WebTableInputTest@a2431d0</td></tr>
+<tr>
+<td title='Slider.SliderInputTest.veridy_rightSlider()'><b>veridy_rightSlider</b><br>Test class: Slider.SliderInputTest</td>
+<td></td>
+<td>0</td>
+<td>Slider.SliderInputTest@649bec2e</td></tr>
+<tr>
+<td title='Slider.SliderInputTest.veridy_leftSlider()'><b>veridy_leftSlider</b><br>Test class: Slider.SliderInputTest</td>
+<td></td>
+<td>0</td>
+<td>Slider.SliderInputTest@649bec2e</td></tr>
+<tr>
+<td title='DoubleClick.DoubleClickInputTest.verify_doubleClick()'><b>verify_doubleClick</b><br>Test class: DoubleClick.DoubleClickInputTest</td>
+<td></td>
+<td>0</td>
+<td>DoubleClick.DoubleClickInputTest@1613674b</td></tr>
+<tr>
+<td title='WebTable.WebTableInputTest.verify_WebTableHeader()'><b>verify_WebTableHeader</b><br>Test class: WebTable.WebTableInputTest</td>
+<td></td>
+<td>0</td>
+<td>WebTable.WebTableInputTest@a2431d0</td></tr>
+<tr>
+<td title='alertHandle.PromptAlertTest.verify_prompt()'><b>verify_prompt</b><br>Test class: alertHandle.PromptAlertTest</td>
+<td></td>
+<td>0</td>
+<td>alertHandle.PromptAlertTest@31e5415e</td></tr>
+</table><p>
+</body>
+</html>
